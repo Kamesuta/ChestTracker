@@ -37,7 +37,7 @@ public class JadeClientContentsPreview implements IBlockComponentProvider {
             return; // don't do it if jade is handling it
         if (config.get(JadeIds.MC_FURNACE)
                 && accessor.getBlock() instanceof AbstractFurnaceBlock &&
-                (accessor.getServerData().contains("furnace", Tag.TAG_LIST) // < 15.7.0
+                (accessor.getServerData().getList("furnace").isPresent() // < 15.7.0
                 || accessor.getServerData().contains(JadeIds.MC_FURNACE.toString()))) // >=15.7.0
             return; // don't do furnaces if handled so progress still shows
 
