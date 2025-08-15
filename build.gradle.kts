@@ -44,6 +44,8 @@ base {
 }
 
 repositories {
+	mavenLocal() // For locally built Where Is It 2.6.5+1.21.7
+	
 	// Parchment Mappings
 	maven {
 		name = "ParchmentMC"
